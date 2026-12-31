@@ -1,0 +1,268 @@
+{
+ "Items": [
+  {
+   "currencyCode": "USD",
+   "retailPrice": 98.32,
+   "armRegionName": "eastus",
+   "armSkuName": "Standard_ND96isr_H100_v5",
+   "skuName": "ND96isrH100v5",
+   "meterName": "ND96isrH100v5",
+   "productName": "Virtual Machines NDsr H100 v5 Series",
+   "unitOfMeasure": "1 Hour",
+   "effectiveStartDate": "2023-12-01T00:00:00Z"
+  },
+  {
+   "currencyCode": "USD",
+   "retailPrice": 1.56003,
+   "armRegionName": "eastus",
+   "armSkuName": "Standard_NC40ads_H100_v5",
+   "skuName": "NC40adsH100v5 Spot",
+   "meterName": "NC40adsH100v5 Spot",
+   "productName": "Virtual Machines NCadsH100v5 Series",
+   "unitOfMeasure": "1 Hour",
+   "effectiveStartDate": "2026-12-01T00:00:00Z"
+  },
+  {
+   "currencyCode": "USD",
+   "retailPrice": 8.82,
+   "armRegionName": "eastus2",
+   "armSkuName": "Standard_NC40ads_H100_v5",
+   "skuName": "NC40adsH100v5",
+   "meterName": "NC40adsH100v5",
+   "productName": "Virtual Machines NCadsH100v5 Series Windows",
+   "unitOfMeasure": "1 Hour",
+   "effectiveStartDate": "2024-03-01T00:00:00Z"
+  },
+  {
+   "currencyCode": "USD",
+   "retailPrice": 41.094,
+   "armRegionName": "eastus2",
+   "armSkuName": "Standard_ND96isr_H100_v5",
+   "skuName": "ND96isrH100v5 Low Priority",
+   "meterName": "ND96isrH100v5 Low Priority",
+   "productName": "Virtual Machines NDsr H100 v5 Series Windows",
+   "unitOfMeasure": "1 Hour",
+   "effectiveStartDate": "2023-12-01T00:00:00Z"
+  },
+  {
+   "currencyCode": "USD",
+   "retailPrice": 1.97127,
+   "armRegionName": "eastus",
+   "armSkuName": "Standard_NC40ads_H100_v5",
+   "skuName": "NC40adsH100v5 Spot",
+   "meterName": "NC40adsH100v5 Spot",
+   "productName": "Virtual Machines NCadsH100v5 Series Windows",
+   "unitOfMeasure": "1 Hour",
+   "effectiveStartDate": "2026-12-01T00:00:00Z"
+  },
+  {
+   "currencyCode": "USD",
+   "retailPrice": 18.985613,
+   "armRegionName": "eastus2",
+   "armSkuName": "Standard_ND96isr_H100_v5",
+   "skuName": "ND96isrH100v5 Spot",
+   "meterName": "ND96isrH100v5 Spot",
+   "productName": "Virtual Machines NDsr H100 v5 Series Windows",
+   "unitOfMeasure": "1 Hour",
+   "effectiveStartDate": "2026-02-01T00:00:00Z"
+  },
+  {
+   "currencyCode": "USD",
+   "retailPrice": 19.664,
+   "armRegionName": "eastus2",
+   "armSkuName": "Standard_ND96isr_H100_v5",
+   "skuName": "ND96isrH100v5 Low Priority",
+   "meterName": "ND96isrH100v5 Low Priority",
+   "productName": "Virtual Machines NDsr H100 v5 Series",
+   "unitOfMeasure": "1 Hour",
+   "effectiveStartDate": "2023-12-01T00:00:00Z"
+  },
+  {
+   "currencyCode": "USD",
+   "retailPrice": 6.98,
+   "armRegionName": "eastus",
+   "armSkuName": "Standard_NC40ads_H100_v5",
+   "skuName": "NC40adsH100v5",
+   "meterName": "NC40adsH100v5",
+   "productName": "Virtual Machines NCadsH100v5 Series",
+   "unitOfMeasure": "1 Hour",
+   "effectiveStartDate": "2024-03-01T00:00:00Z"
+  },
+  {
+   "currencyCode": "USD",
+   "retailPrice": 98.32,
+   "armRegionName": "eastus2",
+   "armSkuName": "Standard_ND96isr_H100_v5",
+   "skuName": "ND96isrH100v5",
+   "meterName": "ND96isrH100v5",
+   "productName": "Virtual Machines NDsr H100 v5 Series",
+   "unitOfMeasure": "1 Hour",
+   "effectiveStartDate": "2023-12-01T00:00:00Z"
+  },
+  {
+   "currencyCode": "USD",
+   "retailPrice": 3.528,
+   "armRegionName": "eastus",
+   "armSkuName": "Standard_NC40ads_H100_v5",
+   "skuName": "NC40adsH100v5 Low Priority",
+   "meterName": "NC40adsH100v5 Low Priority",
+   "productName": "Virtual Machines NCadsH100v5 Series Windows",
+   "unitOfMeasure": "1 Hour",
+   "effectiveStartDate": "2024-03-01T00:00:00Z"
+  },
+  {
+   "currencyCode": "USD",
+   "retailPrice": 102.736,
+   "armRegionName": "eastus2",
+   "armSkuName": "Standard_ND96isr_H100_v5",
+   "skuName": "ND96isrH100v5",
+   "meterName": "ND96isrH100v5",
+   "productName": "Virtual Machines NDsr H100 v5 Series Windows",
+   "unitOfMeasure": "1 Hour",
+   "effectiveStartDate": "2023-12-01T00:00:00Z"
+  },
+  {
+   "currencyCode": "USD",
+   "retailPrice": 3.528,
+   "armRegionName": "eastus2",
+   "armSkuName": "Standard_NC40ads_H100_v5",
+   "skuName": "NC40adsH100v5 Low Priority",
+   "meterName": "NC40adsH100v5 Low Priority",
+   "productName": "Virtual Machines NCadsH100v5 Series Windows",
+   "unitOfMeasure": "1 Hour",
+   "effectiveStartDate": "2024-03-01T00:00:00Z"
+  },
+  {
+   "currencyCode": "USD",
+   "retailPrice": 102.736,
+   "armRegionName": "eastus",
+   "armSkuName": "Standard_ND96isr_H100_v5",
+   "skuName": "ND96isrH100v5",
+   "meterName": "ND96isrH100v5",
+   "productName": "Virtual Machines NDsr H100 v5 Series Windows",
+   "unitOfMeasure": "1 Hour",
+   "effectiveStartDate": "2023-12-01T00:00:00Z"
+  },
+  {
+   "currencyCode": "USD",
+   "retailPrice": 18.169536,
+   "armRegionName": "eastus",
+   "armSkuName": "Standard_ND96isr_H100_v5",
+   "skuName": "ND96isrH100v5 Spot",
+   "meterName": "ND96isrH100v5 Spot",
+   "productName": "Virtual Machines NDsr H100 v5 Series",
+   "unitOfMeasure": "1 Hour",
+   "effectiveStartDate": "2026-01-01T00:00:00Z"
+  },
+  {
+   "currencyCode": "USD",
+   "retailPrice": 41.094,
+   "armRegionName": "eastus",
+   "armSkuName": "Standard_ND96isr_H100_v5",
+   "skuName": "ND96isrH100v5 Low Priority",
+   "meterName": "ND96isrH100v5 Low Priority",
+   "productName": "Virtual Machines NDsr H100 v5 Series Windows",
+   "unitOfMeasure": "1 Hour",
+   "effectiveStartDate": "2023-12-01T00:00:00Z"
+  },
+  {
+   "currencyCode": "USD",
+   "retailPrice": 1.396,
+   "armRegionName": "eastus2",
+   "armSkuName": "Standard_NC40ads_H100_v5",
+   "skuName": "NC40adsH100v5 Low Priority",
+   "meterName": "NC40adsH100v5 Low Priority",
+   "productName": "Virtual Machines NCadsH100v5 Series",
+   "unitOfMeasure": "1 Hour",
+   "effectiveStartDate": "2024-03-01T00:00:00Z"
+  },
+  {
+   "currencyCode": "USD",
+   "retailPrice": 1.396,
+   "armRegionName": "eastus",
+   "armSkuName": "Standard_NC40ads_H100_v5",
+   "skuName": "NC40adsH100v5 Low Priority",
+   "meterName": "NC40adsH100v5 Low Priority",
+   "productName": "Virtual Machines NCadsH100v5 Series",
+   "unitOfMeasure": "1 Hour",
+   "effectiveStartDate": "2024-03-01T00:00:00Z"
+  },
+  {
+   "currencyCode": "USD",
+   "retailPrice": 18.169536,
+   "armRegionName": "eastus2",
+   "armSkuName": "Standard_ND96isr_H100_v5",
+   "skuName": "ND96isrH100v5 Spot",
+   "meterName": "ND96isrH100v5 Spot",
+   "productName": "Virtual Machines NDsr H100 v5 Series",
+   "unitOfMeasure": "1 Hour",
+   "effectiveStartDate": "2026-01-01T00:00:00Z"
+  },
+  {
+   "currencyCode": "USD",
+   "retailPrice": 19.664,
+   "armRegionName": "eastus",
+   "armSkuName": "Standard_ND96isr_H100_v5",
+   "skuName": "ND96isrH100v5 Low Priority",
+   "meterName": "ND96isrH100v5 Low Priority",
+   "productName": "Virtual Machines NDsr H100 v5 Series",
+   "unitOfMeasure": "1 Hour",
+   "effectiveStartDate": "2023-12-01T00:00:00Z"
+  },
+  {
+   "currencyCode": "USD",
+   "retailPrice": 8.82,
+   "armRegionName": "eastus",
+   "armSkuName": "Standard_NC40ads_H100_v5",
+   "skuName": "NC40adsH100v5",
+   "meterName": "NC40adsH100v5",
+   "productName": "Virtual Machines NCadsH100v5 Series Windows",
+   "unitOfMeasure": "1 Hour",
+   "effectiveStartDate": "2024-03-01T00:00:00Z"
+  },
+  {
+   "currencyCode": "USD",
+   "retailPrice": 18.985613,
+   "armRegionName": "eastus",
+   "armSkuName": "Standard_ND96isr_H100_v5",
+   "skuName": "ND96isrH100v5 Spot",
+   "meterName": "ND96isrH100v5 Spot",
+   "productName": "Virtual Machines NDsr H100 v5 Series Windows",
+   "unitOfMeasure": "1 Hour",
+   "effectiveStartDate": "2026-03-01T00:00:00Z"
+  },
+  {
+   "currencyCode": "USD",
+   "retailPrice": 3.890652,
+   "armRegionName": "eastus2",
+   "armSkuName": "Standard_NC40ads_H100_v5",
+   "skuName": "NC40adsH100v5 Spot",
+   "meterName": "NC40adsH100v5 Spot",
+   "productName": "Virtual Machines NCadsH100v5 Series",
+   "unitOfMeasure": "1 Hour",
+   "effectiveStartDate": "2026-12-01T00:00:00Z"
+  },
+  {
+   "currencyCode": "USD",
+   "retailPrice": 4.916268,
+   "armRegionName": "eastus2",
+   "armSkuName": "Standard_NC40ads_H100_v5",
+   "skuName": "NC40adsH100v5 Spot",
+   "meterName": "NC40adsH100v5 Spot",
+   "productName": "Virtual Machines NCadsH100v5 Series Windows",
+   "unitOfMeasure": "1 Hour",
+   "effectiveStartDate": "2026-12-01T00:00:00Z"
+  },
+  {
+   "currencyCode": "USD",
+   "retailPrice": 6.98,
+   "armRegionName": "eastus2",
+   "armSkuName": "Standard_NC40ads_H100_v5",
+   "skuName": "NC40adsH100v5",
+   "meterName": "NC40adsH100v5",
+   "productName": "Virtual Machines NCadsH100v5 Series",
+   "unitOfMeasure": "1 Hour",
+   "effectiveStartDate": "2024-03-01T00:00:00Z"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "name": "richard-workspace",
+ "private": true,
+ "type": "module",
+ "scripts": {
+  "build": "npm run check && vite build",
+  "check": "tsc --noEmit",
+  "lint": "eslint web",
+  "dev": "vite --port 5180 --strictPort",
+  "api:types": "curl -sf --create-dirs -H \"X-Richard: 1\" ${RICHARD_API:-http://127.0.0.1:8787}/api/v1/openapi.json -o node_modules/.cache/openapi.json && openapi-typescript node_modules/.cache/openapi.json -o web/src/lib/api.gen.ts"
+ },
+ "dependencies": {
+  "@fontsource-variable/inter": "^6.0.1",
+  "@fontsource-variable/newsreader": "^6.0.2",
+  "lucide-react": "^1.96.0",
+  "react": "^19.2.0",
+  "react-dom": "^19.2.0"
+ },
+ "devDependencies": {
+  "@eslint/js": "^9",
+  "@types/react": "^19",
+  "@types/react-dom": "^19",
+  "eslint": "^9",
+  "openapi-typescript": "^7.13.0",
+  "prettier": "^3",
+  "typescript": "^5.9.3",
+  "typescript-eslint": "^8",
+  "vite": "^8"
+ }
+}

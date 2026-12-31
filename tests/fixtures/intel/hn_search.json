@@ -1,0 +1,58 @@
+{
+ "hits": [
+  {
+   "_tags": [
+    "story",
+    "author_jonathanhuang",
+    "story_51120884",
+    "front_page"
+   ],
+   "author": "jonathanhuang",
+   "created_at": "2026-12-30T16:38:29Z",
+   "created_at_i": 1798648709,
+   "num_comments": 40,
+   "objectID": "51120884",
+   "points": 265,
+   "story_id": 51120884,
+   "title": "How LLMs work, an intuitive and visual guide",
+   "updated_at": "2026-12-30T19:01:05Z",
+   "url": "https://www.jonathanlhuang.com/llms/"
+  },
+  {
+   "_tags": [
+    "story",
+    "author_go_elmo",
+    "story_51104172",
+    "ask_hn"
+   ],
+   "author": "go_elmo",
+   "created_at": "2026-12-29T14:28:09Z",
+   "created_at_i": 1798554489,
+   "num_comments": 73,
+   "objectID": "51104172",
+   "points": 85,
+   "story_id": 51104172,
+   "story_text": "with jailbroken OWM becoming easily available (e.g. <a href=\"https:&#x2F;&#x2F;openuncensored.com&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;openuncensored.com&#x2F;</a>) sound like an easy thing to decompile &amp; cricumvent ads on e.g. Spotify &#x2F; Youtube &#x2F; others.<p>One can easily save a few 100 bucks &#x2F; year by not having to subscribe anymore, e.g. to spotify<p>This ofc is illegal (and unethical) and a risk, one can get sued, banned, it takes effort &amp; has friction, only some have access, sharing is strictly prohibited - but reminds me of limewire days too - if this is feasible, I wouldnt be shocked seeing people passing that around with friends, like bootlegged movies &#x2F; games were back in the day.<p>What do you think about this?",
+   "title": "Ask HN: With cheap cracked LLMs – will jailbreaking \"freemium\" services bloom?",
+   "updated_at": "2026-12-30T18:57:18Z"
+  },
+  {
+   "_tags": [
+    "story",
+    "author_das_kraken",
+    "story_51103021",
+    "ask_hn"
+   ],
+   "author": "das_kraken",
+   "created_at": "2026-12-29T13:01:28Z",
+   "created_at_i": 1798549288,
+   "num_comments": 112,
+   "objectID": "51103021",
+   "points": 95,
+   "story_id": 51103021,
+   "story_text": "I&#x27;ve been a Software Developer for 25 years, mostly building CRUD apps. Because there&#x27;s no market for selling software development anymore, my bosses are pushing me hard into consulting clients on building their own software factories instead. But I just don&#x27;t see why anyone would want a software factory in the first place?<p>I&#x27;m lucky to be able to also build internal tooling and just with 2-3 parallel Claude Code sessions, my colleagues and I can build SO much more in SO much less time. We&#x27;re easily more productive by a factor of at least 10, while still maintaining a good grip of what the software Claude built actually does (without reviewing every line of code) and iteratively approach a goal.<p>Why would anyone give up this rather balanced approach for a software factory which is 100x more productive, burns tokens like crazy, produces quite a lot of overhead, and in the end, nobody knows what&#x27;s going on anymore?<p>To me, this all sounds like microservices and webscale craze all over again. Maybe a handful of companies (frontier labs and FAANG-like) really do benefit from setting up such factories, but my gut feeling is that 99% would be better off just letting their developers closely steer the LLMs and orchestrate&#x2F;guardrail everything with good old development tools: Git, automated tests, linting, formatting, type-checking, CI&#x2F;CD, etc.",
+   "title": "Ask HN: Why Build a Software Factory?",
+   "updated_at": "2026-12-30T18:56:48Z"
+  }
+ ]
+}

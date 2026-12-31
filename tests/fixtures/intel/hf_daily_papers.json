@@ -1,0 +1,134 @@
+[
+ {
+  "paper": {
+   "id": "2612.45578",
+   "authors": [
+    {
+     "name": "Muxin Zhou",
+     "hidden": false
+    },
+    {
+     "name": "Lechen Zhang",
+     "hidden": false
+    },
+    {
+     "name": "Dezhen Song",
+     "hidden": false
+    }
+   ],
+   "publishedAt": "2026-12-28T00:00:00.000Z",
+   "submittedOnDailyAt": "2026-12-30T00:00:00.000Z",
+   "title": "MapNavBench: Diagnosing Navigation with Vision-Language Models under Map-to-World Gaps",
+   "summary": "Can a robot navigate Disneyland with only a visitor map, or locate victims after an earthquake using a map from before? Maps made for people, such as visitor maps, floor plans and hand-drawn sketches, could let a robot reach a named destination without first scanning the place. A vision-language model (VLM) that calls tools can steer such a robot, but the map is never the world: it is simplified, out of scale, or out of date. We present MapNavBench, a benchmark that makes this map-to-world gap measurable. We formalize the gap as two ladders: a Map Ladder M1-M5, from a to-scale top view down to a sketch of landmarks and their links, and a World Ladder W1-W5, in which one fixed map meets the same building at successive stages of its construction. We construct 75 ladder maps, 68 worlds and nine robot embodiments to cover diverse terrain and application tasks. We propose an agentic harness using the Model Context Protocol (MCP) to give every model the same atomic tools for looking and moving. Across 1,120 episodes, the success rate (SR) falls from 90% on M1 to 52% on M5; once told its position on the map, SR on M5 returns to 98%, indicating that frontier models lack grounding rather than navigation itself, and stale maps cause backtracking detours even when localized. Code, data and run records: https://muxin-zhou.github.io/MapNavBench",
+   "upvotes": 2,
+   "discussionId": "6b34cd708e2cc5e7eac0b6ad",
+   "projectPage": "https://muxin-zhou.github.io/MapNavBench/",
+   "githubRepo": "https://github.com/muxin-zhou/MapNavBench",
+   "githubRepoAddedBy": "user",
+   "ai_summary": "MapNavBench measures how well vision-language agents with tool access navigate from human-oriented maps to real-world buildings, revealing failures with simplified or outdated maps and improvement when position is supplied.",
+   "ai_keywords": [
+    "vision-language model (VLM)",
+    "Model Context Protocol (MCP)",
+    "agentic harness",
+    "tool calling",
+    "frontier models",
+    "grounding",
+    "embodied navigation"
+   ],
+   "ai_summary_model": "deepseek-ai/DeepSeek-V4.1-Flash",
+   "githubStars": 2,
+   "organization": {
+    "_id": "61fb9e24dc607a42af5f193f",
+    "name": "MBZUAI",
+    "fullname": "Mohamed Bin Zayed University of Artificial Intelligence",
+    "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/1643879908583-603ab5664a944b99e81476e8.jpeg"
+   }
+  },
+  "publishedAt": "2026-12-27T19:00:00.000Z",
+  "title": "MapNavBench: Diagnosing Navigation with Vision-Language Models under Map-to-World Gaps",
+  "summary": "Can a robot navigate Disneyland with only a visitor map, or locate victims after an earthquake using a map from before? Maps made for people, such as visitor maps, floor plans and hand-drawn sketches, could let a robot reach a named destination without first scanning the place. A vision-language model (VLM) that calls tools can steer such a robot, but the map is never the world: it is simplified, out of scale, or out of date. We present MapNavBench, a benchmark that makes this map-to-world gap measurable. We formalize the gap as two ladders: a Map Ladder M1-M5, from a to-scale top view down to a sketch of landmarks and their links, and a World Ladder W1-W5, in which one fixed map meets the same building at successive stages of its construction. We construct 75 ladder maps, 68 worlds and nine robot embodiments to cover diverse terrain and application tasks. We propose an agentic harness using the Model Context Protocol (MCP) to give every model the same atomic tools for looking and moving. Across 1,120 episodes, the success rate (SR) falls from 90% on M1 to 52% on M5; once told its position on the map, SR on M5 returns to 98%, indicating that frontier models lack grounding rather than navigation itself, and stale maps cause backtracking detours even when localized. Code, data and run records: https://muxin-zhou.github.io/MapNavBench",
+  "numComments": 1,
+  "isAuthorParticipating": true
+ },
+ {
+  "paper": {
+   "id": "2606.31093",
+   "authors": [
+    {
+     "name": "Bin Xiao",
+     "hidden": false
+    },
+    {
+     "name": "Jingfu Dong",
+     "hidden": false
+    },
+    {
+     "name": "Changran Wang",
+     "hidden": false
+    },
+    {
+     "name": "Yitian Chen",
+     "hidden": false
+    },
+    {
+     "name": "Xiaoyu Zhao",
+     "hidden": false
+    }
+   ],
+   "publishedAt": "2026-12-27T00:00:00.000Z",
+   "submittedOnDailyAt": "2026-12-30T00:00:00.000Z",
+   "title": "Omni-Flow: A Decoupled Inference Framework for Compound Multimodal Models",
+   "summary": "Modern large multimodal models have evolved into rapidly iterating compound systems dynamically composing encoders, language backbones, diffusion/flow-matching modules, and codecs. Existing frameworks remain limited by fixed-stage pipelines and engine-private state-compute coupling, struggling with dynamic orchestration (e.g., inter-stage cycles) while coupling model code to orchestration glue, state movement, and deployment topology. We present Omni-Flow, a decoupled multimodal inference framework separating orchestration, state, and computation into three framework-owned planes. Control Flow orchestrates and routes via a statically declared, dynamically driven workflow graph supporting branching and inter-stage cycles; Data Flow extracts KV caches, intermediate tensors, and weights from engine-private GPU memory for unified management across single-GPU sharing and cross-node heterogeneous resharding; and Compute Flow hierarchically reuses mature LLM engines, consolidates shared codec and diffusion runtimes, and isolates model-specific operators. Model authors provide only a declarative workflow graph, per-role compute hooks, and deployment config; Omni-Flow has onboarded 20 public models with zero core model-specific branches. Evaluation shows cross-process decoupling and global KV management retain 97.3%-99.8% of native SGLang throughput, while cross-node heterogeneous resharding achieves 5.0x-11.4x native bandwidth including packing overhead and up to 1.95x faster TTFT. End-to-end on Qwen3-Omni, Omni-Flow improves closed-loop speech throughput by 22.1% over SGLang-Omni (with equivalent streaming operators), raising uncached image+text throughput by 43.6% and cutting TTFA tail latency by 38.2%; on BAGEL, it lifts concurrent understanding throughput by 14.2% over vLLM-Omni, while same-GPU weight sharing frees 25.4 GiB of GPU memory and cuts long-context TTFT tail latency by 30.8%.",
+   "upvotes": 0,
+   "discussionId": "6b352754954ff80a361fe31f",
+   "githubRepo": "https://github.com/meituan-longcat/omni-flow",
+   "githubRepoAddedBy": "user",
+   "githubStars": 43
+  },
+  "publishedAt": "2026-12-26T19:00:00.000Z",
+  "title": "Omni-Flow: A Decoupled Inference Framework for Compound Multimodal Models",
+  "summary": "Modern large multimodal models have evolved into rapidly iterating compound systems dynamically composing encoders, language backbones, diffusion/flow-matching modules, and codecs. Existing frameworks remain limited by fixed-stage pipelines and engine-private state-compute coupling, struggling with dynamic orchestration (e.g., inter-stage cycles) while coupling model code to orchestration glue, state movement, and deployment topology. We present Omni-Flow, a decoupled multimodal inference framework separating orchestration, state, and computation into three framework-owned planes. Control Flow orchestrates and routes via a statically declared, dynamically driven workflow graph supporting branching and inter-stage cycles; Data Flow extracts KV caches, intermediate tensors, and weights from engine-private GPU memory for unified management across single-GPU sharing and cross-node heterogeneous resharding; and Compute Flow hierarchically reuses mature LLM engines, consolidates shared codec and diffusion runtimes, and isolates model-specific operators. Model authors provide only a declarative workflow graph, per-role compute hooks, and deployment config; Omni-Flow has onboarded 20 public models with zero core model-specific branches. Evaluation shows cross-process decoupling and global KV management retain 97.3%-99.8% of native SGLang throughput, while cross-node heterogeneous resharding achieves 5.0x-11.4x native bandwidth including packing overhead and up to 1.95x faster TTFT. End-to-end on Qwen3-Omni, Omni-Flow improves closed-loop speech throughput by 22.1% over SGLang-Omni (with equivalent streaming operators), raising uncached image+text throughput by 43.6% and cutting TTFA tail latency by 38.2%; on BAGEL, it lifts concurrent understanding throughput by 14.2% over vLLM-Omni, while same-GPU weight sharing frees 25.4 GiB of GPU memory and cuts long-context TTFT tail latency by 30.8%.",
+  "numComments": 1,
+  "isAuthorParticipating": false
+ },
+ {
+  "paper": {
+   "id": "2612.46239",
+   "authors": [
+    {
+     "name": "Seungjae Lim",
+     "hidden": false
+    },
+    {
+     "name": "Sukmin Cho",
+     "hidden": false
+    },
+    {
+     "name": "Sumin Lee",
+     "hidden": false
+    },
+    {
+     "name": "Youngjin Kwon",
+     "hidden": false
+    }
+   ],
+   "publishedAt": "2026-12-29T00:00:00.000Z",
+   "submittedOnDailyAt": "2026-12-30T00:00:00.000Z",
+   "title": "Cast: Locality-Aware Co-location for Efficient Multi-Agent LLM Serving",
+   "summary": "Multi-agent systems repeatedly invoke identifiable agents over growing contexts, creating substantial opportunities for prefix KV reuse. Whether these opportunities become cache hits depends on which agents share a serving instance: their KV traffic determines prefix survival, and missed prefixes introduce prefill that delays co-located decoding. On Mixture-of-Experts models, the same grouping also determines expert-weight sharing. Therefore, agent placement changes both the work that the serving system must perform and its execution cost. We present Cast, which determines which agents to co-locate into serving-level agent groups using a cost model that jointly predicts prefix retention, missed-prefill demand, and shared step time from reusable agent profiles. Its runtime adapts placement as workloads change while preserving reusable KV. Across four multi-agent workflows, Cast reduces mean call latency by up to 44% and mean job completion time by up to 42% relative to Agentix.",
+   "upvotes": 9,
+   "discussionId": "6b34ad688e2cc5e7eac0b46e",
+   "organization": {
+    "_id": "635b304962fb2bc1b52c6291",
+    "name": "KAIST",
+    "fullname": "KAIST",
+    "avatar": "/avatars/orgs/635b304962fb2bc1b52c6291.svg"
+   }
+  },
+  "publishedAt": "2026-12-28T19:00:00.000Z",
+  "title": "Cast: Locality-Aware Co-location for Efficient Multi-Agent LLM Serving",
+  "summary": "Multi-agent systems repeatedly invoke identifiable agents over growing contexts, creating substantial opportunities for prefix KV reuse. Whether these opportunities become cache hits depends on which agents share a serving instance: their KV traffic determines prefix survival, and missed prefixes introduce prefill that delays co-located decoding. On Mixture-of-Experts models, the same grouping also determines expert-weight sharing. Therefore, agent placement changes both the work that the serving system must perform and its execution cost. We present Cast, which determines which agents to co-locate into serving-level agent groups using a cost model that jointly predicts prefix retention, missed-prefill demand, and shared step time from reusable agent profiles. Its runtime adapts placement as workloads change while preserving reusable KV. Across four multi-agent workflows, Cast reduces mean call latency by up to 44% and mean job completion time by up to 42% relative to Agentix.",
+  "numComments": 1,
+  "isAuthorParticipating": true
+ }
+]

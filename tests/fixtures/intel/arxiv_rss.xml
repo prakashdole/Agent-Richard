@@ -1,0 +1,97 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<rss xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
+  <channel>
+    <title>cs.LG, cs.CL, cs.AI, cs.CV updates on arXiv.org</title>
+    <link>http://rss.arxiv.org/rss/cs.LG+cs.CL+cs.AI+cs.CV</link>
+    <description>cs.LG, cs.CL, cs.AI, cs.CV updates on the arXiv.org e-print archive.</description>
+    <atom:link href="http://rss.arxiv.org/rss/cs.LG+cs.CL+cs.AI+cs.CV" rel="self" type="application/rss+xml"/>
+    <docs>http://www.rssboard.org/rss-specification</docs>
+    <language>en-us</language>
+    <lastBuildDate>Wed, 30 Dec 2026 19:01:02 +0000</lastBuildDate>
+    <managingEditor>rss-help@arxiv.org</managingEditor>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 -0500</pubDate>
+    <skipDays>
+      <day>Sunday</day>
+      <day>Saturday</day>
+    </skipDays>
+    <item>
+      <title>Optimizer Choice at Fixed Token and Time Budgets in Small Transformer and Mamba-2 Language Models</title>
+      <link>https://arxiv.org/abs/2612.45397</link>
+      <description>arXiv:2612.45397v1 Announce Type: new 
+Abstract: Optimizer comparisons for language-model pretraining depend on the tuning protocol, the training budget, and whether cost is counted in tokens or in time. We compare AdamW, Muon, Shampoo, and sampled-Fisher K-FAC on Transformer and Mamba-2 language models with about 150M and 300M parameters. Each advanced optimizer acts on the same hidden linear matrices, and an AdamW fallback updates the remaining parameters. The protocol was frozen before the final runs: 376 calibration runs select configurations at 67.1M training tokens, and 48 final runs train on 536.9M FineWeb-Edu tokens with three paired seeds. Under this protocol no advanced arm has lower validation loss than AdamW at AdamW's completion time. K-FAC's mean Mamba-2 validation loss is lower by 0.0010 and 0.0055 nats/token at 1.98 and 2.85 times the training time, with test differences of mixed sign. Muon leads AdamW by 0.87 nats/token on both Transformers at the selection budget and finishes 0.2233 behind on the 300M Transformer. Nine post hoc runs examine Muon's weight decay. Decoupled decay is multiplied by the learning rate, so the untuned coefficient of 0.1 shrinks Muon's matrices 7 to 200 times as fast per update as AdamW's. Rescaling Muon's coefficient to equalize that rate, with nothing else retuned, puts Muon 0.1186 nats/token ahead of AdamW on the 300M Transformer over three seeds, and 0.0715 ahead at AdamW's completion time. On one seed each, the same change puts Muon 0.1564 ahead on the 150M Transformer and within 0.02 of AdamW on both Mamba-2 models. The frozen protocol's Muon result therefore reflects its decay setting and its short selection budget. Calibration consumed 35% of the 658 recorded GPU-hours.</description>
+      <guid isPermaLink="false">oai:arXiv.org:2612.45397v1</guid>
+      <category>cs.LG</category>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 -0500</pubDate>
+      <arxiv:announce_type>new</arxiv:announce_type>
+      <dc:rights>http://creativecommons.org/licenses/by/4.0/</dc:rights>
+      <dc:creator>Kavin Ravi</dc:creator>
+    </item>
+<item>
+      <title>Beyond Warm Starts: When Does Better Discovery Translate into Better Self-Improvement?</title>
+      <link>https://arxiv.org/abs/2612.45398</link>
+      <description>arXiv:2612.45398v1 Announce Type: new 
+Abstract: Evaluating self-improving agents by best-so-far candidates hides whether finite feedback can deploy discoveries or select useful parents. Under exact expressivity parity ($\mathcal{F}_{\mathcal{L}}=\mathcal{F}_0$) across ten multifidelity physics tasks, frozen-weight models (qwen4-max, deepseek-v4-pro) beat a strong classical rule (ARD-Var) in 21/32 two-round pools yet deployed gains in only 14/32 (Qwen, $-.00720$) and 11/32 (DeepSeek, $-.00760$) disjoint-start blocks. Invoking recursive macros in 87.7%-92.0% of later source proposals gave no consistent transfer edge over pooled distillation or no library ($L_0$), including in a $2\times 2$ cross-model PDE study, and 192 randomized parent-edit pairs under shared history showed no discovery gain from editing the feedback winner ($-.00081$, $p=.457$). Over four online PDE/ODE rounds (20 fresh blocks), crossover plus a $60\times 4$ check cut downside by 98% versus greedy search ($p_{\mathrm{Holm}}=.0146$, harm $35\%\to 2.5\%$) without raising mean gain ($-.0176$, $p=.178$), rejecting 17/24 gains alongside 12/13 losses. In a preregistered 64-block online packing and scheduling confirmation where six-instance screens track initial baseline loss (1,152 calls, 97.5% valid slots, 63/64 active blocks), a frozen three-action selective gate beats rate-matched random acceptance by $+.609$ pp ($p=3\times 10^{-5}&lt;\alpha=.025$), cuts raw downside mass by 77% ($p_{\mathrm{Holm}}=4\times 10^{-5}$) while keeping 90% of raw gain, and beats uniform review by $+.331$ pp ($p_{\mathrm{Holm}}=.0314$) with 68.6% fewer reviews.</description>
+      <guid isPermaLink="false">oai:arXiv.org:2612.45398v1</guid>
+      <category>cs.LG</category>
+      <category>cs.AI</category>
+      <category>cs.NE</category>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 -0500</pubDate>
+      <arxiv:announce_type>new</arxiv:announce_type>
+      <dc:rights>http://arxiv.org/licenses/nonexclusive-distrib/1.0/</dc:rights>
+      <dc:creator>Hang Diao, Fan Zhang</dc:creator>
+    </item>
+<item>
+      <title>Financial Time-Series Generation: A Systematic Survey of Taxonomy, Evaluation, Datasets, and Open Challenges</title>
+      <link>https://arxiv.org/abs/2612.45402</link>
+      <description>arXiv:2612.45402v1 Announce Type: new 
+Abstract: The rapid advancement of generative artificial intelligence has catalyzed a paradigm shift in quantitative finance, transitioning from traditional point forecasting toward comprehensive financial time-series generation (FTSG) across extrapolation, imputation, and full-scale data synthesis. This transition is motivated by the critical need to simulate rare market regimes, reconstruct incomplete historical records, and produce privacy-preserving synthetic environments for stress testing and trading execution. However, empirical financial properties - including heavy tails, volatility clustering, non-stationarity, and regime shifts - pose severe hurdles for generic generative frameworks. In this systematic survey, we review 131 studies from 2021 to early 2026 to bridge the gap between machine learning capabilities and econometric validity. We introduce a two-level taxonomy structuring the domain across task formulations and algorithmic families, establishing a multi-dimensional evaluation protocol encompassing distributional fidelity, stylized facts preservation, and downstream utility. Furthermore, we catalog curated financial databases and benchmark suites while addressing empirical dataset construction pitfalls. Finally, we identify pivotal open challenges in causal representation learning, econometrically bounded modeling, and online adaptation under distribution shifts. This review provides a standardized roadmap for developing robust, domain-aligned financial generative models.</description>
+      <guid isPermaLink="false">oai:arXiv.org:2612.45402v1</guid>
+      <category>cs.LG</category>
+      <category>cs.CL</category>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 -0500</pubDate>
+      <arxiv:announce_type>new</arxiv:announce_type>
+      <dc:rights>http://creativecommons.org/licenses/by/4.0/</dc:rights>
+      <arxiv:DOI>10.1038/s44387-026-00166-3</arxiv:DOI>
+      <dc:creator>Yingxiao Zhang, Jiaxin Duan, Yue Zou, Ke Feng, Jing Xiao</dc:creator>
+    </item>
+<item>
+      <title>Cut-Free Piecewise Resampling: Object Integrity, Not Magnification, Governs Budgeted Small-Object Detection</title>
+      <link>https://arxiv.org/abs/2612.45407</link>
+      <description>arXiv:2612.45407v1 Announce Type: new 
+Abstract: When a high-resolution frame is shrunk to the input size that a real-time detector can afford, small objects are lost. Non-uniform resampling spends the pixel budget where the small objects are, but its gains are rarely compared with the simplest alternative: spending the same compute on a larger uniform input. We make this comparison the unit of measurement. With an unchanged YOLO26n on VisDrone, most methods do not pass it. A stitched warp grid, warps learned inside the detector and every paid source of zoom hints end at or below a uniform input of the same total cost, and tiling gains at most 0.4 AP. A main reason is object integrity: a small object torn by the resampling map is found in 9% of cases even when it is magnified at least twice, an intact one in 56%. We therefore propose cut-free piecewise resampling. The frame is partitioned so that no cut crosses a hinted object, and every piece is resized with its own scale into one canvas for one detector pass. With exact hints this gains +1.95 AP at equal cost, as much as 1.3 times the pixels would give. The detector's own previous output serves as a free hint and keeps +1.2 to +1.3 AP in a closed loop on still images. On a second domain, tablet counting, the same sampler without retuning gains +2.9 and +0.9 AP at two budgets. On aerial frames the gain depends on the share of small objects: on a video set where they are a minority we found none.</description>
+      <guid isPermaLink="false">oai:arXiv.org:2612.45407v1</guid>
+      <category>cs.CV</category>
+      <category>eess.IV</category>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 -0500</pubDate>
+      <arxiv:announce_type>new</arxiv:announce_type>
+      <dc:rights>http://creativecommons.org/licenses/by/4.0/</dc:rights>
+      <dc:creator>Vira Filatova, Sanjeev Bhagat, Valentyn Fedorov, Dmytro Filatov</dc:creator>
+    </item>
+<item>
+      <title>GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction</title>
+      <link>https://arxiv.org/abs/2612.45408</link>
+      <description>arXiv:2612.45408v1 Announce Type: new 
+Abstract: Real-time interactive world modeling requires reasoning about how the world evolves and rendering these changes with rich audiovisual detail while maintaining consistency across interactions. Bridging this gap between intelligent planning and continuous generation remains a central challenge, as conventional generative models are primarily designed for offline synthesis. To address this challenge, we present GWM-Elysium-v1, an Agent-Driven Real-Time Omni Streaming Interactive World Model that unifies agent-based planning with real-time audiovisual generation. At its core, we co-design the Omni Planner and Omni Streaming Renderer around a stateful multimodal reference sequence, a unified control protocol that connects high-level intentions with fine-grained generation while preserving persistent world state across interactions. To make this capability practical for real-time interaction, we transform a bidirectional base model into a few-step, controllable causal omni-streaming renderer shared across seven tasks. Furthermore, to ensure coherent and responsive interactions, we introduce segment-aligned scoring with pre-switch frame context, reducing the seam break rate from 17.5% to 0.6% across 238 multi-turn sessions, and integrate real-time serving and spatial rendering for geometrically consistent spatial streaming interactions. GWM-Elysium-v1 outperforms its bidirectional base model across all five benchmarks, surpasses specialist editors and renderers, and achieves the top ranking on RefVIE-Bench, WorldDraft, and the generalization split of SolarRenderer-Bench, ahead of leading commercial models. These results demonstrate the potential of agent-driven omni-streaming generation as a unified foundation for interactive world modeling, opening up new possibilities for live creation, conversational avatars, spatial exploration, embodied play, and immersive interactive experiences.</description>
+      <guid isPermaLink="false">oai:arXiv.org:2612.45408v1</guid>
+      <category>cs.CV</category>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 -0500</pubDate>
+      <arxiv:announce_type>new</arxiv:announce_type>
+      <dc:rights>http://arxiv.org/licenses/nonexclusive-distrib/1.0/</dc:rights>
+      <dc:creator>Dianyi Wang, Leheyi De, Shu Yao, Wenhan Wang, Wenhao Fan, Xiangzhao Hao, Xiaotian Yang, Zhiyue Zhao, Zhongyao Wang, Zongbao Zhang, Bo Peng, Chaofan Ma, Gengxiong Zhuang, Ji Zhao, Junshu Pan, Qian Yu, Xianghao Yu, Xuehai Bai, Yan Hu, Yuanyang Yin, Yuhan Zhang, Ziyang Chu, Zongyang Qiu, Huipeng Deng, Bin Fu, Qiaosheng Zhang, Kaipeng Zhang, Tong Wu, Yu Qiao</dc:creator>
+    </item>
+<item>
+      <title>YiMu: Direct Your Avatar in Real Time with Versatile Control</title>
+      <link>https://arxiv.org/abs/2612.45409</link>
+      <description>arXiv:2612.45409v1 Announce Type: new 
+Abstract: Interactive video generation requires models to respond to a sequence of control signals while maintaining temporal coherence. Recent advances in multimodal conditioning and real-time generation have enabled applications ranging from digital human assistants to interactive video editing and film production. We introduce YiMu, a family of models for interactive video generation. The first model in the series, YiMu v1, focuses on real-time audiovisual avatar generation. Given a reference image, a voice reference, and a stream of text instructions, YiMu v1 jointly generates synchronized speech and video. Users can select the avatar's timbre, direct its speech and body movements, specify how it interacts with objects, and edit the scene during generation. We adapt the bidirectional MiniMax-H3 backbone to causal autoregressive generation through two stages of teacher forcing, first on general videos and then on avatar videos with time-aligned annotations for speech, actions, and edits. We use causal ODE distillation for few-step generation and apply windowed distribution matching distillation over long rollouts to reduce error accumulation and narrow the gap between training and inference. Experiments on minute-long interactive scenarios demonstrate competitive visual quality, audiovisual synchronization, and instruction following. With parallel execution and low-precision inference, YiMu v1 streams 768p video at 24 fps with a TTFT of 900 ms. We plan to extend the YiMu family to camera- and action-controlled streaming video generation models.</description>
+      <guid isPermaLink="false">oai:arXiv.org:2612.45409v1</guid>
+      <category>cs.CV</category>
+      <category>cs.AI</category>
+      <category>cs.HC</category>
+      <category>cs.MM</category>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 -0500</pubDate>
+      <arxiv:announce_type>new</arxiv:announce_type>
+      <dc:rights>http://creativecommons.org/licenses/by/4.0/</dc:rights>
+      <dc:creator>Yanghao Wang, Hongrui Wang, Dong Liang, Yiling Kuang, Bowen Dong, Rongjin Guo, Leung Ka Chun, Yunqiao Yang, Jiale Yuan, Huankang Guan, Yuyang He, Xinyu Fu, Yang Bo, Tianyu Huang, Kien T. Pham, Chenyang Lei, Suiyun Zhang, Yuhao Liu, Rui Liu, Long Chen</dc:creator>
+    </item>
+</channel></rss>

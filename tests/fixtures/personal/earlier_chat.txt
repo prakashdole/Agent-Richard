@@ -1,0 +1,7 @@
+Speculative decoding basics
+
+You said:
+How does speculative decoding work in vLLM?
+
+ChatGPT said:
+Speculative decoding runs a small draft model that guesses several tokens ahead, and the large model verifies them together.

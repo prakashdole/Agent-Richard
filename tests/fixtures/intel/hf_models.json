@@ -1,0 +1,196 @@
+[
+ {
+  "_id": "6b10d814cba5042dc07f455b",
+  "id": "Qwen/Qwen4-35B-A3B-FP8",
+  "author": "Qwen",
+  "baseModels": {
+   "relation": "quantized",
+   "models": [
+    {
+     "_id": "6b10d7dae96eddf4ca6ce4ed",
+     "id": "Qwen/Qwen4-35B-A3B"
+    }
+   ]
+  },
+  "cardData": {
+   "base_model": [
+    "Qwen/Qwen4-35B-A3B"
+   ],
+   "library_name": "transformers",
+   "license": "apache-2.0",
+   "pipeline_tag": "image-text-to-text"
+  },
+  "gated": false,
+  "lastModified": "2026-12-08T06:26:25.000Z",
+  "likes": 1187,
+  "config": {
+   "model_type": "qwen4_moe",
+   "architectures": [
+    "Qwen4MoeForConditionalGeneration"
+   ]
+  },
+  "downloads": 564596,
+  "safetensors": {
+   "parameters": {
+    "BF16": 3325241968,
+    "I64": 35,
+    "F8_E4M3": 53498019840
+   },
+   "total": 56823261843,
+   "totalFileSize": 60173121247
+  },
+  "tags": [
+   "transformers",
+   "safetensors",
+   "qwen4_moe",
+   "image-text-to-text",
+   "base_model:Qwen/Qwen4-35B-A3B",
+   "base_model:quantized:Qwen/Qwen4-35B-A3B",
+   "license:apache-2.0",
+   "endpoints_compatible",
+   "fp8",
+   "deploy:azure",
+   "region:us"
+  ],
+  "pipeline_tag": "image-text-to-text",
+  "createdAt": "2026-12-03T02:46:44.000Z"
+ },
+ {
+  "_id": "6b10d7dae96eddf4ca6ce4ed",
+  "id": "Qwen/Qwen4-35B-A3B",
+  "author": "Qwen",
+  "cardData": {
+   "library_name": "transformers",
+   "license": "apache-2.0",
+   "pipeline_tag": "image-text-to-text"
+  },
+  "gated": false,
+  "lastModified": "2026-12-08T06:25:25.000Z",
+  "likes": 12450,
+  "config": {
+   "model_type": "qwen4_moe",
+   "architectures": [
+    "Qwen4MoeForConditionalGeneration"
+   ]
+  },
+  "downloads": 620206,
+  "safetensors": {
+   "parameters": {
+    "BF16": 56823261808,
+    "I64": 35
+   },
+   "total": 56823261843,
+   "totalFileSize": 113646872640
+  },
+  "tags": [
+   "transformers",
+   "safetensors",
+   "qwen4_moe",
+   "image-text-to-text",
+   "license:apache-2.0",
+   "eval-results",
+   "endpoints_compatible",
+   "deploy:azure",
+   "region:us"
+  ],
+  "pipeline_tag": "image-text-to-text",
+  "createdAt": "2026-12-03T02:45:46.000Z"
+ },
+ {
+  "_id": "6ac87279c9d527ebb329f4d1",
+  "id": "Qwen/Qwen-Image-2.1-Turbo",
+  "author": "Qwen",
+  "baseModels": {
+   "relation": "finetune",
+   "models": [
+    {
+     "_id": "6aa76e4e82b01847860c8406",
+     "id": "Qwen/Qwen-Image-2.1"
+    }
+   ]
+  },
+  "cardData": {
+   "license": "other",
+   "license_name": "qwen-research",
+   "license_link": "LICENSE",
+   "library_name": "diffusers",
+   "pipeline_tag": "text-to-image",
+   "base_model": "Qwen/Qwen-Image-2.1",
+   "tags": [
+    "qwen",
+    "image-generation",
+    "image-editing",
+    "diffusers"
+   ]
+  },
+  "gated": false,
+  "lastModified": "2026-10-12T09:45:49.000Z",
+  "likes": 1143,
+  "config": {},
+  "downloads": 36295,
+  "safetensors": {
+   "parameters": {
+    "BF16": 7115124736
+   },
+   "total": 7115124736,
+   "totalFileSize": 14230314691
+  },
+  "tags": [
+   "diffusers",
+   "safetensors",
+   "qwen",
+   "image-generation",
+   "image-editing",
+   "text-to-image",
+   "base_model:Qwen/Qwen-Image-2.1",
+   "base_model:finetune:Qwen/Qwen-Image-2.1",
+   "license:other",
+   "diffusers:QwenImage21Pipeline",
+   "region:us"
+  ],
+  "pipeline_tag": "text-to-image",
+  "createdAt": "2026-10-09T04:50:01.000Z"
+ },
+ {
+  "_id": "6aaf9d774a43a3fea0c8b63b",
+  "id": "Qwen/Qwen-Image-2.1-PE-I2I",
+  "author": "Qwen",
+  "cardData": {
+   "license": "other",
+   "license_name": "qwen-research",
+   "license_link": "LICENSE",
+   "tags": [
+    "qwen",
+    "prompt-rewriting",
+    "image-editing"
+   ]
+  },
+  "gated": false,
+  "lastModified": "2026-09-20T11:59:48.000Z",
+  "likes": 74,
+  "config": {
+   "model_type": "qwen3_5",
+   "architectures": [
+    "Qwen3_5ForConditionalGeneration"
+   ]
+  },
+  "downloads": 7786,
+  "safetensors": {
+   "parameters": {
+    "BF16": 9409813744
+   },
+   "total": 9409813744,
+   "totalFileSize": 18819783544
+  },
+  "tags": [
+   "safetensors",
+   "qwen3_5",
+   "qwen",
+   "prompt-rewriting",
+   "image-editing",
+   "license:other",
+   "region:us"
+  ],
+  "createdAt": "2026-09-20T08:46:47.000Z"
+ }
+]

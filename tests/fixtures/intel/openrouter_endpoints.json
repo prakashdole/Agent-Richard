@@ -1,0 +1,70 @@
+{
+ "data": {
+  "id": "meta-llama/llama-3.3-70b-instruct",
+  "name": "Meta: Llama 3.3 70B Instruct",
+  "created": 1733506137,
+  "architecture": {
+   "tokenizer": "Llama3",
+   "instruct_type": "llama3",
+   "modality": "text->text",
+   "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
+    "text"
+   ]
+  },
+  "endpoints": [
+   {
+    "name": "DeepInfra | meta-llama/llama-3.3-70b-instruct",
+    "provider_name": "DeepInfra",
+    "pricing": {
+     "prompt": "0.0000001",
+     "completion": "0.00000032",
+     "discount": 0
+    },
+    "status": 0,
+    "quantization": "fp8",
+    "context_length": 131072
+   },
+   {
+    "name": "AkashML | meta-llama/llama-3.3-70b-instruct",
+    "provider_name": "AkashML",
+    "pricing": {
+     "prompt": "0.0000002",
+     "completion": "0.00000052",
+     "input_cache_read": "0.0000001",
+     "discount": 0
+    },
+    "status": 0,
+    "quantization": "fp8",
+    "context_length": 131072
+   },
+   {
+    "name": "Parasail | meta-llama/llama-3.3-70b-instruct",
+    "provider_name": "Parasail",
+    "pricing": {
+     "prompt": "0.00000022",
+     "completion": "0.0000005",
+     "input_cache_read": "0.00000011",
+     "discount": 0
+    },
+    "status": 0,
+    "quantization": "fp8",
+    "context_length": 131072
+   },
+   {
+    "name": "Cloudflare | meta-llama/llama-3.3-70b-instruct",
+    "provider_name": "Cloudflare",
+    "pricing": {
+     "prompt": "0.000000293",
+     "completion": "0.000002253",
+     "discount": 0
+    },
+    "status": 0,
+    "quantization": "fp8",
+    "context_length": 24000
+   }
+  ]
+ }
+}
